@@ -4,6 +4,7 @@ Hello everyone, this is an almost only theoretical tutorial, but don't worry: I 
 ## Libraries you will need
 1. `matplotlib`
 2. `opencv-python`
+3. `numpy`
 
 ## How much do you see?
 With your eyes, you have a large visual field(VF) which is not equal for vertical and horizontal direction. If you consider only your right eye(RE), your VF covers almost 160° in horizontal and 120° in vertical direction. Using both your eyes you can reach almost 180° along horizontal direction. However, we can percieve the world with maximum resolution only in a tiny spot in the center of our VF, called <b>FOVEA</b>. When we move away from the fovea, our visual acuity drops almost instant. So you have a visual acuity of almost 10/10 in your fovea (if you don't have any visual issue ), but, at almost 60° your acuity drops to 1/60!!
